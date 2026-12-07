@@ -44,3 +44,7 @@ not do.
 ## Licence
 
 Apache-2.0, the same as dev-prune itself.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/dev-prune](https://vkrishna04.me/projects/dev-prune).
